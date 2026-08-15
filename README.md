@@ -79,16 +79,10 @@ I am particularly interested in the intersection of **software engineering and A
 ### Backend & Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,postgres,mongodb,mysql,redis&perline=8" alt="Backend and Databases" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,mysql=8" alt="Backend and Databases" />
 </p>
 
-### Cloud, DevOps & Tooling
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,aws,vscode,postman&perline=8" alt="Cloud DevOps and Tooling" />
-</p>
-
----
 
 ## AI / ML Expertise
 
