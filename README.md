@@ -286,21 +286,29 @@ Go complements my C++ and Python experience by introducing a practical approach 
 
 ## GitHub Analytics
 
+## GitHub Analytics
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Govindkawsankar&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C4B5FD" height="180" alt="GitHub Statistics" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Govindkawsankar&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C4B5FD&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" height="180" alt="GitHub Streak" />
+  <a href="https://github.com/Govindkawsankar">
+    <img src="https://github-stats-extended.vercel.app/api?username=Govindkawsankar&show_icons=true&hide_border=true&count_private=false&include_all_commits=true&rank_icon=github&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C4B5FD" height="180" alt="GitHub Statistics" />
+  </a>
+  <a href="https://github.com/Govindkawsankar">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Govindkawsankar&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C4B5FD&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" height="180" alt="GitHub Streak" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Govindkawsankar&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=A78BFA&text_color=C4B5FD" width="420" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Govindkawsankar&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=A78BFA&text_color=C4B5FD" width="420" alt="Top Languages" />
 </p>
+
+## GitHub Trophies
 
 ---
 
 ## GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Govindkawsankar&theme=onestar&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Govindkawsankar&theme=onestar&no-frame=true&no-bg=true&margin-w=10&column=7" width="100%" alt="GitHub Trophies" />
 </p>
 
 ---
