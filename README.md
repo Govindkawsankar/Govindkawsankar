@@ -62,25 +62,7 @@ I am particularly interested in the intersection of **software engineering and A
 
 ---
 
-## Tech Stack
 
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,go,javascript,bash&perline=8" alt="Programming Languages" />
-</p>
-
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,react&perline=8" alt="Frontend Technologies" />
-</p>
-
-### Backend & Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,mysql=8" alt="Backend and Databases" />
-</p>
 
 
 
